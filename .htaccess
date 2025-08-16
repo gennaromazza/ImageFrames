@@ -1,0 +1,17 @@
+RewriteEngine On
+RewriteBase /imageframes/
+
+# Serve index.html directly for the root of the application. Without this
+# rule the rewrite below would match and trigger a fallback on index.html
+# for the root path as well, which can cause infinite loops. See §13.
+RewriteRule ^index\.html$ - [L]
+
+# Allow assets and other existing files through without redirection.
+RewriteRule ^assets/ - [L]
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule . - [L]
+
+# Fallback SPA routing. Any other request is routed back to the
+# base index.html so that React Router can handle it client side.
+RewriteRule . /imageframes/index.html [L]

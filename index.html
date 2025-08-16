@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Manifest registration for the PWA. The href points to the manifest
+         inside the `/imageframes` base path as required by the spec (see §7.1).
+         When deployed the root of the site will be `/imageframes/` and
+         therefore this relative link will resolve correctly. -->
+    <link rel="manifest" href="/imageframes/manifest.json" />
+    <title>ImageFrames</title>
+  </head>
+  <body class="bg-gray-50 text-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

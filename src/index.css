@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles and resets. Feel free to extend this file with
+ * additional custom classes or to import shadcn/ui styles when
+ * available. The default background colour ensures a neutral base for
+ * the UI as per standard Tailwind practices.
+ */
+body {
+  @apply bg-gray-50 text-gray-900;
+}
